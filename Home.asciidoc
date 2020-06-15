@@ -4,6 +4,8 @@
 A collection of some common requests I've seen...
 
 [cols=2*]
+|===
 |1|11
 
 |2|22
+|===
