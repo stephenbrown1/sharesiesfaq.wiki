@@ -1,6 +1,9 @@
-= COmmon requests
+= Common topics on sharesies
 :hardbreaks:
 
-Welcome to the sharesiesfaq wiki!
+A collection of some common requests I've seen...
 
-A collection of some common requests I've seen
+[cols=2*]
+|1|11
+
+|2|22
