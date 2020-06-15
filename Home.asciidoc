@@ -1,3 +1,6 @@
+= COmmon requests
+:hardbreaks:
+
 Welcome to the sharesiesfaq wiki!
 
 A collection of some common requests I've seen
